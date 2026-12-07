@@ -8,6 +8,10 @@ InfraClarity AI restores degraded optical imagery from drone and telephoto inspe
 
 Images captured at safe standoff distances or during inclement weather often suffer from atmospheric haze, rain, low light, telephoto vibration blur, and sensor shot noise. InfraClarity AI diagnoses these degradations and executes an ordered restoration pipeline so that critical defects—hairline weld cracks, rust pitting, loose bolt threads, and damaged glass insulator sheds—can be analyzed with high visual acuity.
 
+## Live Demo
+
+[Open InfraClarity AI](https://infraclarity-ai-owner-web.onrender.com)
+
 ---
 
 ## Key Features

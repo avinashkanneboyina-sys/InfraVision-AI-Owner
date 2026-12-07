@@ -26,7 +26,7 @@ Images captured at safe standoff distances or during inclement weather often suf
 
 ### Prerequisites
 - Python 3.11+
-- Node.js 18+
+- Node.js 20.19+ or 22.12+
 
 ### 1. Backend Setup
 ```bash
@@ -35,6 +35,11 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate | Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
 uvicorn app.main:app --reload --port 8000
+```
+
+Optional deep-model support requires PyTorch:
+```bash
+pip install -r requirements-ml.txt
 ```
 
 ### 2. Frontend Setup
@@ -49,6 +54,12 @@ npm run dev
 make dev
 ```
 Open `http://localhost:3000` in your web browser.
+
+---
+
+## Deploy on Render
+
+The root `render.yaml` defines a free FastAPI web service and a static frontend. In Render, create a Blueprint from the `main` branch of [InfraVision-AI-Owner](https://github.com/avinashkanneboyina-sys/InfraVision-AI-Owner). The API uses the classical image-processing pipeline by default; optional PyTorch models require separate installation and model weights.
 
 ---
 

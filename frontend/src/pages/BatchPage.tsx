@@ -146,7 +146,7 @@ export const BatchPage: React.FC = () => {
           <AlertCircle className="w-5 h-5 flex-shrink-0 text-rose-500 mt-0.5" />
           <div className="flex-1 space-y-1">
             <span className="font-semibold">Batch Error:</span> {batchError}
-            {batchError.includes('Backend offline') && (
+            {batchError.includes('Backend offline') && import.meta.env.DEV && (
               <p className="text-[11px] text-rose-600/90 dark:text-rose-400 font-mono mt-1">
                 Tip: Run <code className="bg-rose-100 dark:bg-rose-900/80 px-1 py-0.5 rounded font-bold">npm run dev</code> from your terminal to launch both the backend on port 8000 and the frontend.
               </p>

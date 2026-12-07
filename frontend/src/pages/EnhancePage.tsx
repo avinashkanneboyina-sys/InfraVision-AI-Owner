@@ -85,7 +85,7 @@ export const EnhancePage: React.FC = () => {
           <AlertCircle className="w-5 h-5 flex-shrink-0 text-rose-500 mt-0.5" />
           <div className="flex-1 space-y-1">
             <span className="font-semibold">Error:</span> {error}
-            {error.includes('Backend offline') && (
+            {error.includes('Backend offline') && import.meta.env.DEV && (
               <p className="text-[11px] text-rose-600/90 dark:text-rose-400 font-mono mt-1">
                 Tip: Run <code className="bg-rose-100 dark:bg-rose-900/80 px-1 py-0.5 rounded font-bold">npm run dev</code> in your terminal so both the FastAPI backend and frontend run together.
               </p>

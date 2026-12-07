@@ -1,11 +1,11 @@
 import { Capabilities, DegradationReport, EnhanceOptions, JobStatus } from '../types';
 
-const API_BASE = '/api/v1';
+const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api/v1';
 
 export function formatApiError(err: any): string {
   const msg = err?.message || '';
   if (msg.includes('Failed to fetch') || err?.name === 'TypeError') {
-    return 'Backend offline: Cannot connect to FastAPI server at http://127.0.0.1:8000. Please start it using "npm run dev".';
+    return 'Backend offline: Cannot connect to the API server. Please try again later.';
   }
   return msg || 'Unexpected network error';
 }
